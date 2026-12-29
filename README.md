@@ -37,6 +37,13 @@ of gut feel.
 - **Goldman Sachs** — Risk Management
 - **Deloitte** — Cyber Security · Data Analytics
 
+## 🔭 Currently
+
+- 🎓 Final year of B.E. Computer Science & Business Systems at BMSIT&M
+- 💼 Applying for internships in software, fintech, automation and AI — available to join immediately, full-time, in Bengaluru
+- 📈 4–5 years following Indian stock markets, 2–3 years in crypto
+- 🛠️ Building small automation tools that solve my own problems first
+
 ## 🎯 What I'm looking for
 
 Internships and entry-level roles in **software engineering, frontend
